@@ -2,7 +2,7 @@
 
 **AI Automation · Revenue Operations · Business Transformation**
 
-I combine 15 years of entrepreneurial and operational leadership with hands-on AI automation, data engineering and software development.
+I spent 15 years building and running my own company. Over time, I started developing our internal systems myself because the software we were using often couldn't do what we needed it to do.
 
 As a co-founder and COO, I built and scaled a business to over 20 employees and $1.5M in annual revenue, developing many of the technical systems behind its growth myself.
 
